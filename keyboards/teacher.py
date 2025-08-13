@@ -5,13 +5,16 @@ def teacher_menu():
         keyboard=[
             [KeyboardButton(text="📊 گزارش فروش دوره")],
             [KeyboardButton(text="👨‍🎓 وضعیت دانشجویان")],
-            [KeyboardButton(text="✍️ ویرایش محتوای دوره")],
-            [KeyboardButton(text="📢 ارسال اطلاعیه به دانشجوها")],
-            [KeyboardButton(text="🚀 ایجاد کد تخفیف")],
-            [KeyboardButton(text="🗂 مدیریت تیکت‌ها")],
-            [KeyboardButton(text="🔄 اطلاع‌رسانی آپدیت دوره")],
-            [KeyboardButton(text="📤 ارسال فایل یا تمرین جدید")],
-            [KeyboardButton(text="🔙 بازگشت به منوی اصلی")]
+            # ... سایر دکمه‌ها
+            [KeyboardButton(text="🔙 بازگشت به مرحله قبل"), KeyboardButton(text="🏠 بازگشت به منوی اصلی")]
+        ],
+        resize_keyboard=True
+    )
+
+def back_menu():
+    return ReplyKeyboardMarkup(
+        keyboard=[
+            [KeyboardButton(text="🔙 بازگشت به مرحله قبل"), KeyboardButton(text="🏠 بازگشت به منوی اصلی")]
         ],
         resize_keyboard=True
     )

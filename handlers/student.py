@@ -3,7 +3,7 @@ from keyboards import student as student_kb
 
 router = Router()
 
-@router.message(lambda message: message.text == "👨‍🎓منو دکمه‌های مخصوص دانشجو")
+@router.message(lambda message: message.text == "👨‍🎓 منوی دانشجو")
 async def student_menu(message: types.Message):
     await message.answer(
         "منوی دانشجویان:",
