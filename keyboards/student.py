@@ -9,7 +9,8 @@ def student_menu():
             [KeyboardButton(text="🔔 اطلاعیه‌های مدرس")],
             [KeyboardButton(text="💬 ارتباط با پشتیبانی / مدرس")],
             [KeyboardButton(text="📢 دریافت آپدیت دوره")],
-            [KeyboardButton(text="🔙 بازگشت به منوی اصلی")]
+            [KeyboardButton(text="🔙 بازگشت به مرحله قبل"), KeyboardButton(text="🏠 بازگشت به منوی اصلی")]
         ],
         resize_keyboard=True
     )
+

@@ -7,7 +7,7 @@ def coin_club_menu():
             [KeyboardButton(text="افزایش تعداد جم ها")],
             [KeyboardButton(text="معرفی دوستان")],
             [KeyboardButton(text="عضو در چنل های ما")],
-            [KeyboardButton(text="🔙 بازگشت به منوی اصلی")]
+            [KeyboardButton(text="🏠 بازگشت به منوی اصلی")]
         ],
         resize_keyboard=True
     )
